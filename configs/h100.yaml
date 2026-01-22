@@ -1,0 +1,29 @@
+# H100 GPU configuration
+# High-capacity settings for GPU training
+
+model: lightgbm
+preset: h100
+
+data:
+  data_dir: data
+  feature_set: all  # Use full feature set on H100
+  target: target
+
+training:
+  seed: 42
+  early_stopping_rounds: 200
+
+# Model parameters for H100
+params:
+  n_estimators: 20000
+  learning_rate: 0.001
+  max_depth: 6
+  num_leaves: 64
+  colsample_bytree: 0.1
+  subsample: 0.8
+  reg_alpha: 0.05
+  reg_lambda: 0.05
+  min_child_samples: 500
+  device: gpu
+  gpu_platform_id: 0
+  gpu_device_id: 0

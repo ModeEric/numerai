@@ -1,0 +1,74 @@
+# Data files (large, downloaded via API)
+data/
+*.parquet
+*.csv
+!requirements.txt
+
+# Model artifacts
+models/*.pkl
+models/*.joblib
+models/*.pt
+models/*.pth
+models/*.onnx
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Experiment tracking
+mlruns/
+wandb/
+outputs/
+
+# Logs
+*.log
+logs/
+
+# Secrets
+.env
+*.key
+credentials.json
+
+# Temporary
+tmp/
+temp/
+*.tmp

@@ -1,0 +1,45 @@
+# Experiment: LightGBM depth sweep
+# Test different tree depths to find optimal complexity
+
+experiments:
+  - name: lgbm_depth_3
+    model: lightgbm
+    params:
+      preset: default
+      max_depth: 3
+      num_leaves: 8
+
+  - name: lgbm_depth_4
+    model: lightgbm
+    params:
+      preset: default
+      max_depth: 4
+      num_leaves: 16
+
+  - name: lgbm_depth_5
+    model: lightgbm
+    params:
+      preset: default
+      max_depth: 5
+      num_leaves: 31
+
+  - name: lgbm_depth_6
+    model: lightgbm
+    params:
+      preset: default
+      max_depth: 6
+      num_leaves: 64
+
+  - name: lgbm_depth_7
+    model: lightgbm
+    params:
+      preset: default
+      max_depth: 7
+      num_leaves: 128
+
+  - name: lgbm_depth_8
+    model: lightgbm
+    params:
+      preset: default
+      max_depth: 8
+      num_leaves: 256

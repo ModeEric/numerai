@@ -1,0 +1,33 @@
+# Experiment: Column sampling sweep
+# Test different feature sampling rates
+
+experiments:
+  - name: lgbm_colsample_0.05
+    model: lightgbm
+    params:
+      preset: default
+      colsample_bytree: 0.05
+
+  - name: lgbm_colsample_0.1
+    model: lightgbm
+    params:
+      preset: default
+      colsample_bytree: 0.1
+
+  - name: lgbm_colsample_0.2
+    model: lightgbm
+    params:
+      preset: default
+      colsample_bytree: 0.2
+
+  - name: lgbm_colsample_0.3
+    model: lightgbm
+    params:
+      preset: default
+      colsample_bytree: 0.3
+
+  - name: lgbm_colsample_0.5
+    model: lightgbm
+    params:
+      preset: default
+      colsample_bytree: 0.5

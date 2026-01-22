@@ -1,0 +1,33 @@
+# Experiment: Compare tree-based models
+# Compare LightGBM, XGBoost, and CatBoost
+
+experiments:
+  - name: lightgbm_baseline
+    model: lightgbm
+    params:
+      preset: default
+
+  - name: xgboost_baseline
+    model: xgboost
+    params:
+      preset: default
+
+  - name: catboost_baseline
+    model: catboost
+    params:
+      preset: default
+
+  - name: lightgbm_h100
+    model: lightgbm
+    params:
+      preset: h100
+
+  - name: xgboost_h100
+    model: xgboost
+    params:
+      preset: h100
+
+  - name: catboost_h100
+    model: catboost
+    params:
+      preset: h100
